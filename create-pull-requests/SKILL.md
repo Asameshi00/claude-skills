@@ -1,6 +1,7 @@
 ---
 name: create-pull-requests
 description: PRを作成するときに使用する
+model: sonnet
 ---
 
 ## 出力する際の注意
