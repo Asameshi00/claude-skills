@@ -12,7 +12,7 @@ allowed-tools:
 
 ## フロー
 AGENTS.mdとGUARDRAIL.mdは、1で遷移したskill（coding-ghost-unityまたはcoding-ghost-web）の中にあるものを使ってください。
-goalsは`~/.coding-ghost/goals/`です（`~/.claude/`の中は書き込みのたびに確認が出るため、外に置いています）。
+goalsの場所は、webの場合は`~/.claude/skills/coding-ghost-web/goals/`、unityの場合は`~/.claude/skills/coding-ghost-unity/goals/`です。
 
 1. AskUserQuestionを使って、私にUnityの実装かwebの実装かを尋ねてください
   - unityの場合coding-ghost-unityのskillに遷移してください

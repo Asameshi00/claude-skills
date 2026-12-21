@@ -57,7 +57,7 @@ disallowed-tools:
 | `AGENTS.md` | 実装するときのルールと禁止事項 |
 | `GUARDRAIL.md` | 実装した箇所のチェック項目（全言語に共通） |
 | `guardrails/` | 言語ごとのチェック項目。対象の言語のものだけを読む |
-| `~/.coding-ghost/goals/` | 作成したgoalの置き場所 |
+| `goals/` | 作成したgoalの置き場所 |
 
 ## フロー
 1. `AGENTS.md`と`GUARDRAIL.md`を読んでください

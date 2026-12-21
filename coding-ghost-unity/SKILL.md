@@ -55,8 +55,9 @@ disallowed-tools:
 | `../coding-ghost/SKILL.md` | 共通のフロー |
 | `../coding-ghost/GOAL.md` | goalの雛形 |
 | `AGENTS.md` | 実装するときのルールと禁止事項 |
-| `GUARDRAIL.md` | 実装した箇所のチェック項目 |
-| `~/.coding-ghost/goals/` | 作成したgoalの置き場所 |
+| `GUARDRAIL.md` | 実装した箇所のチェック項目（すべての対象に共通） |
+| `guardrails/` | 対象（ランタイム、エディタ拡張、シェーダー）ごとのチェック項目。該当するものだけを読む |
+| `goals/` | 作成したgoalの置き場所 |
 
 ## フロー
 1. `AGENTS.md`と`GUARDRAIL.md`を読んでください
